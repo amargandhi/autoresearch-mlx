@@ -1,0 +1,24 @@
+[project]
+name = "autoresearch-mlx"
+version = "0.1.0"
+description = "Self-optimising ML training on Apple Silicon"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "mlx>=0.30.0",
+    "numpy",
+    "requests",
+    "pyarrow",
+    "tokenizers",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter",
+    "matplotlib",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"

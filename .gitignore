@@ -1,0 +1,13 @@
+results.tsv
+run.log
+__pycache__/
+*.pyc
+.cache/
+*.egg-info/
+dist/
+build/
+.venv/
+.DS_Store
+*.swp
+*.swo
+*~
